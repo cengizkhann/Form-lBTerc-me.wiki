@@ -1,0 +1,7 @@
+Yıpranma nedeniyle evlenme belgesi düzenlendiğinde eski uluslararası aile cüzdanı geri alınır. Ülkemizde düzenlenen evlenme belgeleri Türkçe ve Fransızca olarak düzenlenmektedir. Bunun nedeni de Türkiye’nin de üye olduğu Uluslararası Kişi Halleri Komisyonu’nun (La Commission Internationale de l'État Civil  veya International Commission on Civil Status) resmi dilinin Fransızca olarak düzenlenmiş olmasıdır. 
+
+İlgili kurum uluslararası alandaki gelişmelerin, bireylerin vatandaşlık ve nüfus kayıtlarında meydana gelecek değişikliklerin izlenmesi, bununla ilgili sorunların çözümü konusunda işbirliğini zorunlu hale getirmesi sonucu kurulmuştur. Değerli kâğıtlar kapsamında bulunan uluslararası aile cüzdanı, şekil ve içeriği İçişleri Bakanlığı tarafından tespit edilen bir belge olup yurt dışı seyahatler için vize başvurusu ya da göçmenlik başvurusu gibi işlemlerde söz konusu belgenin tercümesine ihtiyaç duyulmaktadır. 
+
+Ayrıca farklı bir ülke vatandaşı ile yapılacak evliliklerde de evlilik belgesi ve bu kapsamda evrak tercümesi ihtiyacı doğmaktadır. Temin edilen uluslararası aile cüzdanı veya evlenme belgesinin uluslararası geçerliliği ancak tercümesinin apostil onayı almasıyla mümkün olmaktadır. İlgili yabancı makamlara yönelik olarak hazırlanan [formül b tercüme](https://onattercume.com/formul-b-tercume) dokümanı ancak gerekli dilde (Fransızca dâhil)  düzenlenmiş olduğunda evlenme belgesinin uluslararası özellik kazanması anlamına gelir. 
+
+
